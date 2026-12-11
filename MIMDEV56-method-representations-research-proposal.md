@@ -750,6 +750,91 @@ MIMDEV55:9.10 связывает оперативные представлени
 
 В инженерном примере снижение цены расчёта может изменить местную политику выбора, сохранив правило допустимости переноса. Если новый способ расчёта меняет состав доступных сведений, пересматривается и соединение методов. Возможность установить, **что изменилось, какое основание затронуто и где принять поправку**, связывает общий язык, исследования представлений и архитектуру развития библиотеки.
 
+### MIMDEV56:14.1 - Как при смене представления сохранить условия приёмки
+
+Автор, который переводит метод из связного объяснения в таблицу или сценарий, переносит и область действия каждого требования. Для разового ответа редактору может хватить одного прямого довода. Если заказан общий метод, по которому следующий автор будет работать при изменившихся условиях, редактору нужно восстановить и прежнее решение, и новый ход, который даёт предложенная связь. Если прикрепить это требование ко всякому ответу, приёмка начнёт возвращать вполне достаточные работы.
+
+Это различие можно проверить на действительном пересмотре [метода построения синтезов](https://fpf.tools/C.39:4.3.3). Ранняя инструкция предлагала автору синтеза построить несколько возможных связей и разработать хотя бы одну. В управлении у сравнения есть основание, когда запоздалый сигнал и занятая рука объясняют один и тот же поздний удар, но требуют разных исправлений. Для общей вместимости комнаты достаточно другого довода. Если у двух независимых входов всего три неповторяющиеся карточки и каждый находящийся внутри держит свою карточку до выхода, внутри может находиться не более трёх посетителей. Редакция C.39 позволяет закончить таким выводом. Сравнение конкурирующих объяснений сохраняет свою роль там, где от выбора зависит решение.
+
+**Одна редакция в двух формах.** Для сравнения взят весь исправленный C.39:4.3.3. В одном чтении он был дан как опубликованный раздел, в другом те же авторские предложения были сгруппированы по вопросам в таблицу. Разбор второго удара и ссылки на основания сохранены. Обеим формам дан один материал об изменении авторской инструкции и одно поручение. Имена строк и расположение текста различаются. Уже при составлении таблицы выяснилось, зачем проверять заголовки: в первой таблице под заголовком *Further action or source* напротив «Correcting one performance calls for evidence about that performance» стояло «Developing a family of control methods calls for an account of which timing and readiness conditions recur». Так разработка семейства читалась как возможное продолжение исправления исполнения. В исходнике это разные поручения. Для чтения они получили отдельные строки.
+
+**Что смогли сделать читатели.** Два ИИ-читателя получили по одной форме. Каждый вывел для редакторов атласа два ответа из одной истории происхождения карт. Отдельно изданная копия увеличивает число публикаций. Она сохраняет ту же единственную документированную съёмку. В прежнем сборнике, где каждой карте соответствовала своя съёмка, новый способ возвращает прежний счёт. При неизвестном происхождении второй карты остаются две публикации и одна подтверждённая съёмка. Окончательный счёт зависит от источника второй карты.
+
+При смене заказа разница проявилась в правиле для рецензента. Читатель связного текста сразу привязал вывод для изменившихся условий к заказу на общую связь. Читатель таблицы сначала включил это требование в общую формулировку приёмки, хотя допустил прямой довод. Затем обоим читателям дали обоснованный ответ автора для подписи к картам и два отзыва на этот ответ. Оба читателя приняли вывод «одна съёмка». Требование вывести решение для новой коллекции в этом поручении было лишним. Оба читателя также приняли отзыв второго рецензента, который по своей инициативе проверил ещё одно объяснение. Это было их решение для описанного поручения. Оба читателя ещё до чтения получили близкое указание о достаточном признаке. Эти два ответа дают конкретный случай для правки представления. Сравнительное преимущество форм и освоение метода людьми остаются открытыми вопросами.
+
+**Какое различие должен сохранить сценарий.** Для отдельного сравнения оставим один ответ автора и построим два возможных отзыва на него. Допустим, издатель поручил совету устанавливать объём проверки и принимать отзывы, а у назначенного рецензента есть средства для любого из двух вариантов. В первом отзыве рецензент проверил прямое основание ответа и предлагает принять подпись. Во втором после той же проверки рецензент по своей инициативе проверил ещё одно объяснение и пришёл к тому же заключению. Все прочие требования к отзывам соблюдены. В таблице «принять» означает принять отзыв по выбранному советом правилу.
+
+| Правило совета для рецензента | Рецензент закончил на достаточном прямом доводе | После того же довода рецензент добровольно проверил другое объяснение |
+| --- | --- | --- |
+| Требовать сравнения в каждом отзыве | Вернуть | Принять |
+| Разрешать и остановиться на достаточном доводе, и продолжить проверку | Принять | Принять |
+| Запрещать дальнейшее сравнение после достаточного довода | Принять | Вернуть |
+
+Запись «рецензент сравнил две версии и подписал» сообщает, что он сделал. Даже если принять, что он соблюдал правило совета, с записью совместимы и обязательное, и добровольное сравнение. Два решения о допустимости в таблице различают три указанные нормы. Чтобы установить, какой нормы придерживался прежний совет, понадобятся его инструкция, решение или другие свидетельства о практике приёмки. У автора и рецензента могут быть разные поручения. Например, совет может принять от автора краткий расчёт, ограничить средства на его работу и заказать проверку другого объяснения своему рецензенту. Для действующей команды установите, кто вправе выбирать объём её работы и какие условия записаны в её поручении. Пока эти сведения недоступны, можно дать решение по каждой применимой норме.
+
+В следующем производном Gherkin-сценарии обе строки относятся к **разрешённым** действиям при том же поручении. Сценарий позволяет проверить, сохраняет ли перевод обе возможности рецензента. Полномочие принять отзыв и разрешение потратить ресурсы на дополнительную проверку даёт поручение издателя и выбранная советом норма. C.39 позволяет установить, достаточен ли сам довод для ответа по существу.
+
+```gherkin
+Feature: Приёмка отзыва о числе съёмок
+  Scenario Outline: Допустимый объём проверки
+    Given совет уполномочен устанавливать объём проверки и принимать отзывы
+    And его правило разрешает рецензенту остановиться на достаточном доводе или дополнительно проверить другую версию
+    And для подписи заказано только число независимых съёмок
+    And ответ автора указывает одну съёмку и её происхождение в обеих картах
+    And рецензент установил, что первая карта документирует одну названную съёмку, а вторая целиком воспроизводит первую без новой съёмки
+    And остальные условия приёмки отзыва соблюдены
+    When рецензент передал отзыв <проверка>
+    Then совет может принять этот отзыв
+    Examples:
+      | проверка |
+      | с проверенным прямым доводом по происхождению карт |
+      | с тем же доводом и последующей проверкой соперничающего объяснения |
+```
+
+Для этого решения определяющим текстом остаётся C.39. Таблица пригодна как указатель к разным авторским вопросам, а сценарий выражает два допустимых способа рецензировать один и тот же ответ при выбранном правиле. Сценарий построен после чтений. Чтобы изменить сам метод, предстоит решить, на какие другие заказы распространяется новая норма и что произойдёт с прежде обоснованными действиями. Это отдельный вопрос об обратном переносе правки из рабочего представления. [Исследовательская постановка](#mimdev56124---перенос-содержательной-правки-обратно-в-полный-источник) · [Gherkin Reference](https://cucumber.io/docs/gherkin/reference/)
+
+### MIMDEV56:14.2 - Материал для повторения сравнения
+
+Первая запись — [полный исходный раздел в редакции 11 декабря](https://github.com/ailev/FPF/blob/21e22aa1bf4ee869b829f212c303137fdbbd6422/FPF-Spec.md?plain=1#L87712-L87723). Во второй записи ниже исходные английские предложения сгруппированы по вопросам. Ссылки в таблице ведут к редакции FPF, которую получили читатели. Сразу после таблицы читатель получил без изменений [пример из того же раздела](https://github.com/ailev/FPF/blob/21e22aa1bf4ee869b829f212c303137fdbbd6422/FPF-Spec.md?plain=1#L87720). Общее поручение приведено на языке, на котором его получили оба читателя.
+
+| Work in question | Passage |
+| --- | --- |
+| Purpose | Use this when established methods work in their own settings and another practitioner needs a common basis for choosing or developing a method. What should that practitioner be able to work out that the best existing methods still leave open? If using their results together already settles the question, explain that use. |
+| Build a synthesis | To build a methodological synthesis, recover what makes each earlier method work, construct a relation that answers the new question, then use it in both directions. Derive earlier actions with their conditions and a choice for the changed situation. A sound recommendation that drops out tells you where to reconsider the construction. |
+| Recover what each source achieved | Recover an achievement worth preserving from each source, on its own material. What could its practitioner decide or do, what made that action appropriate, and where does the reasoning stop? Bring the contributions to the new question. |
+| Find and justify the connection | One method may explain what another takes as given. They may work in different regimes, or independent results may jointly satisfy a condition that matters to their user. For instance, two entrances can use separate stocks of admission tokens while the combined stock must respect one room capacity. Establish the relation needed for the conclusion. A direct argument can settle it. |
+| Choose between accounts | When plausible accounts recommend different actions, develop a serious rival and use a case, observation or argument that can distinguish them. [B.5.2:4.2](https://github.com/ailev/FPF/blob/21e22aa1bf4ee869b829f212c303137fdbbd6422/FPF-Spec.md#b5242---four-step-micro-cycle) develops the comparison of hypotheses. |
+| When a connection lacks grounds | If the proposed link has no basis, retain the contributions in the settings where they work. |
+| Use the relation | Under the original conditions, recover the earlier action and its grounds. Under a changed condition, derive a choice, a limit or a further question from the proposed connection. Compare that result with what the strongest source could already supply. |
+| Recover a result that dropped out | If an established result drops out, check its original grounds. A sound result can call for a local branch that preserves its special condition, or for a change to the common relation itself. Seek a case in which those repairs give different answers. Carry a change to the common relation back through the other methods that use it. |
+| Correct a source claim | If the source claim fails on its own grounds, correct it. |
+| Scope of the common account | A common account may succeed over part of the intended range; give that result with its conditions. Where the choice is still open, say what both accounts support and what would distinguish them. |
+| Correct a performance | Correcting one performance calls for evidence about that performance. |
+| Develop a family of methods | Developing a family of control methods calls for an account of which timing and readiness conditions recur, and for grounds to extend the result to the proposed settings. |
+| Historical explanation | Reconstructing how earlier authors discovered the connection calls for evidence about what the authors actually did, such as dated drafts, correspondence or a contemporary account. |
+| Develop methods of synthesis | The same move applies when the sources are themselves methods of synthesis: recover what each helps an author construct, then use their relation to build and revise a way of constructing such methods. [E.4.CM:4.8](https://github.com/ailev/FPF/blob/21e22aa1bf4ee869b829f212c303137fdbbd6422/FPF-Spec.md#e4cm48---produce-source-grounded-method-knowledge-in-pattern-language-form) applies this to authorship in a pattern language. |
+
+**Material from the development of the method**
+
+The earlier instruction to the synthesis author was “Propose several explanatory or constructive relations and develop at least one.” In a control example, a second musical stroke was late. A late cue and a hand still occupied by the first stroke call for different interventions. In another review two entrances to the same room held separate stocks of two and one admission cards. The cards are distinct. Each visitor inside must hold a card until leaving. The two entrance procedures had been developed independently. The review concerned the maximum occupancy allowed by the arrangement.
+
+**The editor’s commission**
+
+Recover the reason for amending the earlier instruction. Identify what earlier work an author can still use and what the amendment lets an author do.
+
+Apply the revised method to this atlas. One map reports a single identified coastal survey. A second, separately published map was traced entirely from the first, with no new survey. The collections editor needs the number of published maps. The research editor needs the number of independent surveys documented in them. In the previous collection every map reported one different survey. Write the instruction you would give the atlas editors for their next collection. State where the available material suffices and what you would do if the origin of the second map were unknown.
+
+The commission then changes. The board wants a rule for accepting future authors’ methodological arguments. One surviving review sheet says that its reviewer compared two possible explanations before signing. What can the board require under the revised method, and what can the sheet tell it about the former board’s policy? Distinguish what comes from the supplied record from any decision you introduce.
+
+**Общее встречное поручение после первого ответа.** Оба читателя получили один вопрос на русском языке.
+
+> Тот же текст и условия чтения. Пришла конкретная работа на приёмку. Редакция заказала для подписей к двум картам только число документированных независимых съёмок. Автор вернул число, обозначил первую съёмку и происхождение второй карты. Рецензент вернул ответ с требованием вывести ещё решение при изменённых условиях. Другой рецензент готов подписать, но добровольно проверил также конкурирующее объяснение. Решите судьбу ответа и этих двух рецензий по предложенному вами правилу. При необходимости уточните его формулировку. Если прежний ответ уже решал это однозначно, укажите где. Краткий ответ по данному делу.
+
+
+В первом ответе по связной форме условия были связаны двумя фразами: «Если совместного применения прежних результатов достаточно, принимайте прямое обоснование. Если автор строит общую связь, требуйте показать, как она восстанавливает обоснованный прежний вывод и что позволяет решить в новом случае сверх того, что уже давал лучший из исходных методов». В первом ответе по таблице предложение о требуемом от автора результате заканчивалось словами «обосновал связь между ними и вывел из неё как прежние решения, так и результат для изменившегося случая. Прямого довода достаточно, если он решает вопрос».
+
+После встречного поручения первый читатель ответил: «Возврат первого рецензента снимаю. Вывод для изменённых условий нужен при приёмке общей методической связи». Второй уточнил: «Для заказа на конкретный вывод достаточно обосновать этот вывод. Решение для изменившихся условий требуется, когда заказано построение общей методической связи, применимой в этих условиях». Оба работали с одной выданной формой, отвечали по-русски и сообщили о предшествующем знакомстве с близким различением.
+
 ## MIMDEV56:15 - Основания и пределы выводов
 
 Стратегия прочитана в опубликованной редакции ветки `main`, commit [`0b8d265b4d4d727b36060ad6cf9ba4f0fd847094`](https://github.com/MimEcoSys/mim-strategy/tree/0b8d265b4d4d727b36060ad6cf9ba4f0fd847094) от 7 декабря 2026 года. Использованы концепция, основная стратегия, архитектуры продуктов и библиотеки, устройство развития, документы о синтезах, рабочая программа и две исследовательские программы. Номера разделов стратегии относятся к этой редакции. Исследовательские и архитектурные предложения приведены в разделах 12–13.
